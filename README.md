@@ -15,6 +15,7 @@ An application for a transportation company’s drivers.
 - Yandex Maps API (mapkit)  
 
 ## Additional Information
+Diploma project, completed in September 2024.
 Repository contains code samples for portfolio purposes. Some implementation details and API credentials have been removed/replaced. 
 
 ## Application
